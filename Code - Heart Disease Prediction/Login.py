@@ -1,8 +1,7 @@
 from tkinter import *
 from tkinter import messagebox
-import mysql.connector
+import mysql.connector 
 import os 
-
 
 
 root=Tk()
@@ -89,11 +88,11 @@ def signup_command():
 
 
 #icon
-image_icon=PhotoImage(file="Images/icon.png")
+image_icon=PhotoImage(file="../Images/icon.png")
 root.iconphoto(False,image_icon)
 
 #header
-logo=PhotoImage(file="Images/header.png")
+logo=PhotoImage(file="../Images/header.png")
 myimage=Label(image=logo)
 myimage.place(x=0,y=0)
 

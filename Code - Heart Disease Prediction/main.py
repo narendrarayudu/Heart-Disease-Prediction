@@ -8,7 +8,7 @@ from tkinter import ttk
 import os
 from tkinter import messagebox
 
-import matplotlib
+import matplotlib 
 from sklearn import model_selection
 
 matplotlib.use("TkAgg")
